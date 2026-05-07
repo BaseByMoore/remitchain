@@ -34,7 +34,7 @@ export function RemitWidget() {
     <div style={{ maxWidth: 400, margin: '40px auto', padding: 20, border: '1px solid #ddd', borderRadius: 8 }}>
       <h2 style={{ marginTop: 0 }}>RemitChain Widget</h2>
 
-      <label style={{ display: 'block', marginBottom: 4, fontSize: 14 }}>Sender Secret Key</label>
+      <label style={{ display: 'block', marginBottom: 4, fontSize: 14 }}>Your Secret Key</label>
       <input
         type="password"
         value={senderSecret}
@@ -42,7 +42,7 @@ export function RemitWidget() {
         style={{ width: '100%', padding: 8, marginBottom: 12, boxSizing: 'border-box' }}
       />
 
-      <label style={{ display: 'block', marginBottom: 4, fontSize: 14 }}>Destination Public Key</label>
+      <label style={{ display: 'block', marginBottom: 4, fontSize: 14 }}>Wallet Address</label>
       <input
         type="text"
         value={destination}
